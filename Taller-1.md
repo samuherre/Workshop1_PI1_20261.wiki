@@ -1,6 +1,4 @@
-# Página: Taller 1
-
-## Evidencias – Taller 1 Git, GitHub y Django
+# Evidencias – Taller 1 Git, GitHub y Django
 
 En esta sección se presentan las evidencias solicitadas en el taller, incluyendo capturas de pantalla y enlaces al repositorio.
 
