@@ -27,4 +27,4 @@ Repositorio público: [Workshop1_PI1_20261](https://github.com/samuherre/Worksho
 El repositorio es público para permitir la validación del trabajo.
 
 ## Evidencias
-Las evidencias del taller se encuentran en la página: [Taller 1](url)
+Las evidencias del taller se encuentran en la página: [Taller 1](https://github.com/samuherre/Workshop1_PI1_20261/wiki/Taller-1)
