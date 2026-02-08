@@ -81,4 +81,4 @@ La búsqueda devuelve las películas cuyo título coincide con el texto ingresad
 
 ## Conclusiones
 
-Las conclusiones del taller se encuentran en la página: [Conclusiones](url)
+Las conclusiones del taller se encuentran en la página: [Conclusiones](https://github.com/samuherre/Workshop1_PI1_20261/wiki/Conclusiones)
